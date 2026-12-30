@@ -15,8 +15,17 @@
 #### function vs loop
 <img width="4080" height="1523" alt="20261211_212316" src="https://github.com/user-attachments/assets/765bfd10-76bc-4bc2-a343-47ffc1ebad08" />
 
+###overloading functions
+*Function overloading lets multiple functions share the same name while accepting different parameter types or numbers of arguments; the compiler selects the best match when the function is called. For example, C++ can define print(int) and print(double) to handle integers and decimal values differently.
+´´´ double area(float a, float b) {
+   // Function with two parameters of type double.
+}´´´
+<img width="585" height="300" alt="Screenshot 2026-12-30 at 14-18-05 overloading functions at DuckDuckGo" src="https://github.com/user-attachments/assets/3e60a20c-cb73-410c-ab3f-81da046655ad" />
+
+
 #### Resources;
 * **https://www.w3schools.com/cpp/cpp_switch.asp
 * **https://www.geeksforgeeks.org/cpp/switch-statement-in-cpp/
 * https://www.w3schools.com/cpp/cpp_functions.asp
 * https://www.geeksforgeeks.org/cpp/functions-in-cpp/
+* https://www.scaler.com/topics/function-overloading-in-cpp/
